@@ -1,6 +1,6 @@
 [package]
 name = "rusqlite_regex"
-version = "0.8.1"
+version = "0.8.2"
 authors = ["xuxiaocheng <2762267080@qq.com>"]
 edition = "2024"
 rust-version = "1.94.0"

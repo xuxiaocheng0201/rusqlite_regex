@@ -8,6 +8,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.8.2] - 2026-12-11
+
+### Changed
+
+* 更新 rusqlite 到 `>=0.42,<=0.44`
+
+## [0.8.1] - 2026-11-15
+
+### Changed
+
+* 更新 rusqlite 到 `>=0.42,<=0.43`
 ## [0.8.1] - 2026-11-15
 
 ### Changed

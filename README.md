@@ -51,6 +51,7 @@ This is the compatible version map between `rusqlite_regex` and `rusqlite`:
 
 | `rusqlite_regex` version | `rusqlite` version           |
 |--------------------------|------------------------------|
+| =0.8.2                   | >=0.42,<=0.44               |
 | =0.8.1                   | >=0.42,<=0.43               |
 | =0.8.0                   | >=0.42,<=0.42               |
 | =0.7.0                   | >=0.32,<=0.41                |
